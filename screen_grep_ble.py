@@ -13,7 +13,7 @@ blueFactor = 0.15
 def fast_avg_rgb():
     with mss.mss() as sct:
         # print(sct.monitors)
-        monitor = sct.monitors[2]  # full screen
+        monitor = sct.monitors[0]  # full screen
         sct_img = sct.grab(monitor)
         img = np.array(sct_img, dtype=np.uint8)
         b, g, r, _ = img.mean(axis=(0, 1))
